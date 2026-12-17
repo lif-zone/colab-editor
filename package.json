@@ -15,7 +15,9 @@
       "./src/primereact/*": "npm:primereact/*"
     },
     "dependencies": {
-      "util": "npm:lif-kernel/empty"
+      "util": "npm:lif-kernel/empty",
+      "yjs": "^13.6.33",
+      "lib0": "^0.2.99"
     },
     "patches": {
       "primereact": {

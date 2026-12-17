@@ -55,7 +55,8 @@ function App() {
 
       switch (type) {
         case "INIT": {
-          setValue(data);
+          isFirstChange.current = false;
+          editorRef.current!.editor!.setContents(data, "api");
           break;
         }
         case "AUTHENTICATED": {
