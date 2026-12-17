@@ -3,13 +3,53 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "lif": {
+    "webapp": "./index.html",
+    "web_exports": {
+      "./src/main.tsx": "./src/main_lif.tsx?mjs",
+      "./vite.svg": "./public/vite.svg"
+    },
+    "exports": {
+      "./src/primeicons/*": "npm:primeicons/*",
+      "./src/primeflex/*": "npm:primeflex/*",
+      "./src/primereact/*": "npm:primereact/*"
+    },
+    "dependencies": {
+      "util": "npm:lif-kernel/empty"
+    },
+    "patches": {
+      "primereact": {
+        "./package.json": {
+          "json": {
+            "exports": {
+              "./api": "./api/api.esm.js",
+              "./avatar": "./avatar/avatar.esm.js",
+              "./avatargroup": "./avatargroup/avatargroup.esm.js",
+              "./componentbase": "./componentbase/componentbase.esm.js",
+              "./hooks": "./hooks/hooks.esm.js",
+              "./iconbase": "./iconbase/iconbase.esm.js",
+              "./menubar": "./menubar/menubar.esm.js",
+              "./portal": "./portal/portal.esm.js",
+              "./ripple": "./ripple/ripple.esm.js",
+              "./tag": "./tag/tag.esm.js",
+              "./tooltip": "./tooltip/tooltip.esm.js",
+              "./utils": "./utils/utils.esm.js",
+              "./icons/*": "./icons/*/index.esm.js",
+              "./resources/*": "./resources/*"
+            }
+          }
+        }
+      }
+    }
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
     "server": "nodemon server.js",
-    "start": "node server.js"
+    "start": "node server.js",
+    "serve": "npx lif-kernel serve -p 3000"
   },
   "dependencies": {
     "@faker-js/faker": "^8.0.2",
