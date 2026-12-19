@@ -51,7 +51,7 @@
     "preview": "vite preview",
     "server": "nodemon server.js",
     "start": "node server.js",
-    "serve": "npx lif-kernel serve -p 3000"
+    "serve": "npx lif-serve -p 3000"
   },
   "dependencies": {
     "@faker-js/faker": "^8.0.2",
