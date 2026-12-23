@@ -42,9 +42,11 @@ The project runs on [LIF](https://github.com/lif-zone/lif-kernel) as it is:
 LIF lets a browser open a communication channel directly to any other
 browser or server, by *topics*:
 
-- `lifnet.listen(TOPIC, ...)` - listen for connections on TOPIC.
+- `lifnet.listen(TOPIC, ...)` - listen for connections on `TOPIC`,
+  such as `"colab-editor/my-document"`.
   similar to`tcp.listen()`, `http.listen()` and `websocket.listen()`
-- `lifnet.connect(TOPIC, ...)` - connect to a TOPIC.
+- `lifnet.connect(TOPIC, ...)` - connect to a `TOPIC`,
+  such as `"colab-editor/my-document"`.
   similar to `tcp.connect`, http.fetch()` and `websocket.connect()`
 
 Every page of a document serves the topic `colab-editor/NAME` and connects
