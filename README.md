@@ -1,6 +1,6 @@
-# Colab Editor
+# Colab Editor [Live Demo](https://colab-editor.pub.site)
 <div align="center">
-  <img src="./demo.png" />
+  <a href="https://colab-editor.pub.site"><img src="./demo.png" /></a>
 </div>
 This is demo for colaborative editor using Quill Editor and React
 
