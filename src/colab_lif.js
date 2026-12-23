@@ -111,7 +111,7 @@ class LifSocket {
     try {
       while (!this.closed && (await this.connectNext()));
     } catch (err) {
-      console.error("collab: scan failed", err);
+      console.error("colab: scan failed", err);
     }
     if (!this.closed) {
       this.timer = setTimeout(() => this.scan(), SCAN_MS);
