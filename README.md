@@ -44,10 +44,10 @@ browser or server, by *topics*:
 
 - `lifnet.listen(TOPIC, ...)` - listen for connections on `TOPIC`,
   such as `"colab-editor/my-document"`.
-  similar to`tcp.listen()`, `http.listen()` and `websocket.listen()`
+  Similar to`tcp.listen()`, `http.listen()` and `websocket.listen()`
 - `lifnet.connect(TOPIC, ...)` - connect to a `TOPIC`,
   such as `"colab-editor/my-document"`.
-  similar to `tcp.connect`, http.fetch()` and `websocket.connect()`
+  Similar to `tcp.connect`, `http.fetch()` and `websocket.connect()`
 
 Every page of a document serves the topic `colab-editor/NAME` and connects
 to the other pages that serve it, even if they are on different domains
